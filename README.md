@@ -14,7 +14,7 @@ Mod for The Long Dark that adds a save button to the pause menu, allowing you to
 * **MelonLoader:** 0.7.2
 
 ## Installation
-* If you haven't done so already, install MelonLoader by downloading and running [MelonLoader.Installer.exe](https://github.com/HerpDerpinstine/MelonLoader/releases/latest/download/MelonLoader.Installer.exe).
+* [How to install TLD mods](https://tldmods.net/install.html).
 * Install MelonLoader 0.6.0 or newer.
 * You'll need to download and install [ModSettings](https://github.com/zeobviouslyfakeacc/ModSettings/releases/latest/download/ModSettings.dll) by Zeo. **MOD WON'T WORK WITHOUT IT**
 * Download the latest version of SaveAnytime.dll from the releases page and place it in your Mods folder.
